@@ -109,6 +109,9 @@ article{padding:0;border:0}
 .hero{min-height:530px;background:linear-gradient(90deg,#051c36ef,#061d3690),url(img/home.webp) 65% center/cover var(--deep)}
 .hero p:not(.eyebrow){font-size:1.1rem}
 }
+@media(max-width:600px){
+.hero{background-image:linear-gradient(90deg,#051c36ef,#061d3690),url(img/home-phone.webp)}
+}
 @media(max-width:480px){
 .wrap{width:90%}
 nav{left:-5.55%;right:-5.55%;padding-inline:5.55%}

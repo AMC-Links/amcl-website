@@ -7,6 +7,6 @@ The public website at amclinks.com. Plain HTML, CSS and JavaScript, with no buil
 - `privacypolicy.html`, `cancellations.html`: policies
 - `style.css`, `main.js`: styles, the phone menu and the contact form
 - `img/`, `fonts/`: logo, photo and the Outfit typeface (SIL Open Font License)
-- `login.html`, `whychooseamcl.html`, `fhaapproved.html`, `uspap.html`, `whygetanappraisal.html`: forward old addresses to the right place
+- `login.html`, `whychooseamcl.html`, `fhaapproved.html`, `uspap.html`, `whygetanappraisal.html`, `login.php/`, `resources/`: forward old addresses to the right place
 
 Clients and appraisers sign in at amcl.appraisalscope.com. No order or borrower information belongs here.
